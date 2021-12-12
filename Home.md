@@ -4,6 +4,8 @@ Consigne : gérer l’inscription et l’authentification des utilisateurs ainsi
 
 Groupe : 2TM1-1 AROUS Ikram, BELLAALI Abderrachid, DECEUNINCK Thomas et MEUNIER Arnaud
 
-[Notre CdC](https://github.com/Rachiid94/Projet_Dev2/blob/main/Documentation/CdC_Projet_DevII.pdf)
+[CdC](https://github.com/Rachiid94/Projet_Dev2/blob/main/Documentation/CdC_Projet_DevII.pdf)
+
 [Diagramme UML](https://github.com/Rachiid94/Projet_Dev2/blob/main/Documentation/schema%20uml%20v9.png)
+
 [Schéma d'Architecture](https://github.com/Rachiid94/Projet_Dev2/blob/main/Documentation/Schema_ARCHITECTURE.pdf)
