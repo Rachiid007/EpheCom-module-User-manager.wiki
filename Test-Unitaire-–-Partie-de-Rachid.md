@@ -1,4 +1,3 @@
-# Test Unitaire – Partie de Rachid
 **_test_is_exist_user_name()_** : cette fonction test si un utilisateur existe déjà dans la base données dans le but d’avoir des utilisateur unique.
 * si ont fourni à la cette fonction une chaine vide, celle-ci retourne False.
 * si ont fourni à la cette fonction un nom d’utilisateur non existant, celle-ci retourne False.
