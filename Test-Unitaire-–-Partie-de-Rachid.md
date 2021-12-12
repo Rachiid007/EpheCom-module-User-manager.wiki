@@ -18,3 +18,4 @@ _**test_register_verify()**_ : cette fonction test si les données entrée par l
 * Si les 2 MDP ne sont pas identiques, celle-ci retourne (False, 'Les 2 MDP ne correspondent pas !')
 * Enfin, si tous les champs respect les normes est que tous sont correct, celle-ci retourne (True, "L'utilisateur a été créée").
 
+![Tableau avec les différents cas.](https://github.com/Rachiid94/Projet_Dev2/blob/main/test_unitaire_tableau_rachid.png)
