@@ -1,13 +1,13 @@
-test_is_valid_email:
+# test_is_valid_email:
 Cette fonction permet de tester si un email est dans les normes définies par la méthode.
--Le premier test prend un int et la méthode montre que la méthode renvoie une erreur (EmailNotValid).
--Le second test prend un argument sans @ ni . et la méthode renvoie une erreur (EmailNotValid).
--Le 3 eme test prend un argument sans élément entre le @ et le . et la méthode renvoie une erreur (EmailNotValid).
--Le 4 eme test prend en argument avec 1 seul caractère après le . et la méthode renvoie une erreur (EmailNotValid).
--Le 5 eme test prend en argument un email avec un seul caractère entre le @ et le . et la méthode renvoie true.
--Le 6 eme test prend en argument un email classique et la méthode renvoie true.
+- Le premier test prend un int et la méthode montre que la méthode renvoie une erreur (EmailNotValid).
+- Le second test prend un argument sans @ ni . et la méthode renvoie une erreur (EmailNotValid).
+- Le 3 eme test prend un argument sans élément entre le @ et le . et la méthode renvoie une erreur (EmailNotValid).
+- Le 4 eme test prend en argument avec 1 seul caractère après le . et la méthode renvoie une erreur (EmailNotValid).
+- Le 5 eme test prend en argument un email avec un seul caractère entre le @ et le . et la méthode renvoie true.
+- Le 6 eme test prend en argument un email classique et la méthode renvoie true.
 
-test_is_valid_password:
+# test_is_valid_password:
 Cette fonction permet de tester si un mot de passe est dans les normes définies par la méthode.
 -Le premier test prend en argument un mot de passe de moins de 7 caractères et la méthode renvoie une erreur (PasswordNotValid).
 -Le second test prend en argument un mot de passe de plus de 25 caractères et la méthode renvoie une erreur (PasswordNotValid).
