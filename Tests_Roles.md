@@ -1,2 +1,2 @@
 J'ai tésté des methodes de la classe RolesDBManagement, insert role in the DB, delete role from DB et update role in DB, 
-à chaque cas je prend le cas ou le n'existe pas et le cas ou role existe dans la DB.
+pour chaque cas je prend le cas ou role n'existe pas et le cas ou role existe dans la DB.
