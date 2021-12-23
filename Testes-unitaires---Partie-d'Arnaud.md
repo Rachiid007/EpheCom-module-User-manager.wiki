@@ -1,4 +1,4 @@
-# Explication des fonctions de testes
+# Explication des fonctions de tests
 
 **_test_is_valid_pseudo()_** : cette fonction teste la validité du pseudo, c'est-à-dire que le pseudo respecte la norme définie dans le projet.
 
@@ -29,6 +29,6 @@
 
 * si on fournit une chaine de caractère à la fonction, celle-ci renvoit True ou False si le cryptage a bien été fait.
 
-# Schéma des testes
+# Schéma des tests
 
 ![](https://github.com/Rachiid94/Projet_Dev2/blob/main/images/Test_unit_arnaud.PNG)
