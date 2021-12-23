@@ -9,3 +9,5 @@ Groupe : 2TM1-1 AROUS Ikram, BELLAALI Abderrachid, DECEUNINCK Thomas et MEUNIER 
 [Diagramme UML](https://github.com/Rachiid94/Projet_Dev2/blob/main/Documentation/schema%20uml%20v9.png)
 
 [Schéma d'Architecture](https://github.com/Rachiid94/Projet_Dev2/blob/main/Documentation/Schema_ARCHITECTURE.pdf)
+
+[Analyse du fonctionnement](https://github.com/Rachiid94/Projet_Dev2/blob/main/Documentation/Analyse%20fonctionnement%20du%20groupe%202TM1v2.pdf)
